@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "0.11.3",
+  "version": "0.11.4",
   "date": "2026-11-30",
   "harnessVersion": "0.2.2-rc.5",
   "unitTests": {
-    "passed": 163,
+    "passed": 164,
     "failed": 0
   },
   "nativeChecks": {
@@ -13,8 +13,18 @@
   },
   "freshUnpack": {
     "status": "passed",
-    "unitTests": 163,
+    "unitTests": 164,
     "nativeChecks": 46
+  },
+  "nativeUpgrade": {
+    "status": "installed-enabled-restarted",
+    "sessionRecovered": true,
+    "existingAuthorizationsRecovered": true,
+    "sourceClientHashMatchesInstalled": true
+  },
+  "catalog": {
+    "manualEntriesRetainedAfterRealAccountRefresh": 5,
+    "otherSessionFilesAutoImported": false
   },
   "localSyntheticRender": {
     "status": "passed-in-native-DSH",
@@ -27,12 +37,11 @@
     "privateUploads": 0,
     "review": "human-viewing-required"
   },
-  "regressions": [
-    "Current prepared runtime is used after relocation",
-    "Manual catalog entries and notes survive rebuilds and concurrent updates",
-    "Connected service has one refresh action",
-    "Official links invoke the host browser mechanism and expose a copyable URL"
-  ],
+  "officialLinks": {
+    "systemOpenRequest": "accepted",
+    "errorFeedback": "copyable-address",
+    "browserAppearance": "unconfirmed"
+  },
   "historicalEndToEnd": {
     "status": "previously-completed",
     "scope": [
@@ -47,6 +56,10 @@
   },
   "outstanding": [
     "Independent computer and fresh-account friend testing",
-    "Live confirmation that the final official-account button opens the browser"
-  ]
+    "Live confirmation that the official-account button opens a visible browser page"
+  ],
+  "artifact": {
+    "name": "digital-human-video-bot-v0.11.4.tgz",
+    "sha256": "05a6ebc1404ab7cff4c5af9077f88fffd61bfa839b50794016a42f936fd33184"
+  }
 }
